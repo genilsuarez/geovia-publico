@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "geovia-publico",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-11-17",
+  "observability": { "enabled": true },
+  // Own domain: a fall or a change of the web never touches the links. The zone genil.dev is the one of geo.genil.dev.
+  "routes": [{ "pattern": "share.genil.dev", "custom_domain": true }],
+  "kv_namespaces": [
+    // Copies published by the backend (one key per shared link and the identity providers). Created with `wrangler kv namespace create geovia-compartidos`.
+    { "binding": "SHARES", "id": "REPLACE_WITH_NAMESPACE_ID" },
+    // The maintenance windows of the web Worker: this Worker only reads them to answer /estado.
+    { "binding": "ESTADO", "id": "12f4e0fcc09d4a30ae1106f471acb3a6" }
+  ],
+  "vars": {
+    // Browsers of these origins may read /estado and /acceso/proveedor. The signing key is a Worker secret:
+    //   npx wrangler secret put GEOVIA_PUBLISH_SECRET
+    "ALLOWED_ORIGINS": "https://geo.genil.dev"
+  }
+}

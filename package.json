@@ -1,0 +1,17 @@
+{
+  "name": "geovia-publico",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Worker público de GeoVigía (share.genil.dev): sirve copias firmadas con vencimiento; sin base de datos ni camino al backend.",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "dev": "wrangler dev",
+    "deploy": "npm run check && npm test && wrangler deploy"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "wrangler": "^4.165.0"
+  }
+}

@@ -8,7 +8,7 @@
   "routes": [{ "pattern": "share.genil.dev", "custom_domain": true }],
   "kv_namespaces": [
     // Copies published by the backend (one key per shared link and the identity providers). Created with `wrangler kv namespace create geovia-compartidos`.
-    { "binding": "SHARES", "id": "REPLACE_WITH_NAMESPACE_ID" },
+    { "binding": "SHARES", "id": "9794043386f04574b83d8d6845487488" },
     // The maintenance windows of the web Worker: this Worker only reads them to answer /estado.
     { "binding": "ESTADO", "id": "12f4e0fcc09d4a30ae1106f471acb3a6" }
   ],

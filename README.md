@@ -1,6 +1,6 @@
 # geovia-publico
 
-> **Mapa de la documentación.** Este repo es una de las cinco piezas de GeoVigía y trae solo lo propio: cómo correrla (este README), sus reglas particulares ([AGENTS.md](AGENTS.md)) y un [CHANGELOG.md](CHANGELOG.md) que remite al central. Las reglas, los pendientes, el registro de cambios y toda la documentación del proyecto son únicos y viven en **`geovia-infra`**: [reglas](../geovia-infra/AGENTS.md) · [arquitectura](../geovia-infra/docs/architecture.md) · [pendientes](../geovia-infra/TODO.md) · [cambios](../geovia-infra/CHANGELOG.md) · [índice de todos los documentos](../geovia-infra/docs/README.md). El mapa de los cinco repos está en el [README del espacio de trabajo](../README.md).
+> **Mapa de la documentación.** Este repo trae solo lo propio: cómo correr esta pieza (este README), sus reglas ([AGENTS.md](AGENTS.md)) y un [CHANGELOG.md](CHANGELOG.md) que remite al central. Lo demás es único y vive en **`geovia-infra`**: [reglas](../geovia-infra/AGENTS.md) · [arquitectura](../geovia-infra/docs/architecture.md) · [pendientes](../geovia-infra/TODO.md) · [cambios](../geovia-infra/CHANGELOG.md) · [índice de todos los documentos](../geovia-infra/docs/README.md). Los cinco repos: [README del espacio de trabajo](../README.md).
 
 Worker público de GeoVigía: **share.genil.dev**. Es el punto de exposición mínimo: sirve copias que el backend publicó, con vencimiento, y nada más. No tiene base de datos ni camino al backend, y no guarda nada de lo que envía un visitante.
 

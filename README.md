@@ -27,6 +27,8 @@ npm test        # unitarias, con un KV en memoria
 npm run dev     # wrangler dev
 ```
 
+Pruebas del borde y del WAF de `share.genil.dev` en vivo: `../geovia-infra/scripts/check-edge.sh` (suite diaria) y la batería B7 de [platform-tests.md](../geovia-infra/docs/referencia/platform-tests.md).
+
 ## Despliegue
 
 1. `npx wrangler kv namespace create geovia-compartidos` y poner el id en `wrangler.jsonc` (`SHARES`).
